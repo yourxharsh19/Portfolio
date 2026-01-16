@@ -1,267 +1,492 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Portfolio</title>
-        <link rel="shortcut icon" type="image/png" href="ic.png">
-        <link rel="stylesheet" href='./files/style.css'>
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-        <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
-        
-    </head>
-    <body>
-        
-        <header class="header">
-            
-            <a href="#" class="logo">Portfolio</a>
-            <nav class="navbar" id="myLinks">
-                <a href="#Home" style="--i:1" class="active" >Home</a>
-                <a href="#About" style="--i:2">About</a>
-                <a href="#Skills" style="--i:3">Skills</a>
-                <a href="#Projects" style="--i:4">Projects</a>
-                <a href="#Contact" style="--i:5">Contact</a>
-            </nav>
-        </header>
 
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Harshdeep - B.Tech 2nd Year Student | Frontend & Full-Stack Developer">
+    <title>Harshdeep | Portfolio</title>
+    <link rel="shortcut icon" type="image/png" href="ic.png">
+    <link rel="stylesheet" href='./files/style.css'>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
 
-        <section class="home" id="Home">
-            <div class="home-content">
-                
-                <h3>Hello, It's Me</h3>
-                <h1>MIDHUN V S</h1>
-                <h4 style="--i:6">I'm a Engineering student who is<br>
-                    passionate in <span class="text"></span></h4>
-                
-                <div class="img">
-                     <img src="./img/cropedpic.png" class="responsive">
-                </div>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class='bx bx-moon'></i>
+    </button>
 
-                <div class="home-sci">
-                    <a href="https://www.linkedin.com/in/midhun-v-s"style="--i:7" target="_blank"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://instagram.com/midhun_021"style="--i:8" target="_blank"><i class='bx bxl-instagram' ></i></a>
-                    <a href="https://www.youtube.com/@Unlucky_Coder21"style="--i:9" target="_blank"><i class='bx bxl-youtube'></i></a>
-                    <a href="https://github.com/vsmidhun21"style="--i:10" target="_blank"><i class='bx bxl-github'></i></a>
-                </div>
-                <a href="https://drive.google.com/file/d/18UQSFzY9kdABAWTxDMgy_uBmery6-2q_/view?usp=sharing" style="--i:11" class="btn-box" target="_blank">Download Resume</a>
+    <!-- Header -->
+    <header class="header">
+        <a href="#Home" class="logo">Portfolio</a>
+        <nav class="navbar" id="myLinks">
+            <a href="#Home" class="nav-link active" data-section="Home">Home</a>
+            <a href="#About" class="nav-link" data-section="About">About</a>
+            <a href="#Skills" class="nav-link" data-section="Skills">Skills</a>
+            <a href="#Projects" class="nav-link" data-section="Projects">Projects</a>
+            <a href="#Contact" class="nav-link" data-section="Contact">Contact</a>
+        </nav>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+            <i class='bx bx-menu'></i>
+        </button>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="Home">
+        <div class="animated-bg"></div>
+        <div class="home-content">
+            <h3 class="home-greeting">Hi, I'm</h3>
+            <h1 class="home-name">Harshdeep Singh</h1>
+            <h4 class="home-title">
+                I'm a <span class="text-typing"></span>
+            </h4>
+            <p class="home-tagline">Crafting scalable digital solutions with a focus on seamless user experiences and
+                clean architecture.</p>
+
+            <div class="home-buttons">
+                <a href="#Projects" class="btn btn-primary">View Projects</a>
+                <a href="#Contact" class="btn btn-secondary">Contact Me</a>
             </div>
-        </section>
 
+            <div class="home-sci">
+                <a href="https://www.linkedin.com/in/harshdeep-singh-dev/" class="social-link" target="_blank"
+                    aria-label="LinkedIn">
+                    <i class='bx bxl-linkedin'></i>
+                </a>
+                <a href="https://github.com/yourxharsh19" class="social-link" target="_blank" aria-label="GitHub">
+                    <i class='bx bxl-github'></i>
+                </a>
+            </div>
+        </div>
+        <div class="home-image">
+            <div class="image-wrapper">
+                <img src="main.png" alt="Harshdeep" class="responsive">
+            </div>
+        </div>
+    </section>
 
-        <section>
-            <div class="about" id="About">
-                <div class="about-img">
-                    <img src="./img/midclg.jpeg" class="abt-res">
+    <!-- About Section -->
+    <section class="about" id="About">
+        <div class="container">
+            <h2 class="section-title">About <span>Me</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="main.png" alt="Harshdeep" class="abt-res">
+                    </div>
                 </div>
                 <div class="about-text">
-                    <h2>About <span>Me</span></h2>
-                    <p>I'm a Smart working engineering student specialized in Electronics and Communication Engineering.
-                        Along with my degree, I completed Python, SQL, Java, Cybersecurity courses and various technologies.
-                        I learnt has helped me develop a project called "Drowsiness Detection & Alerting System".
-                        It was during this project that I discovered that I am a team player.
-                        I am currently seeking roles where I can utilize my experience and skill.<br>
-                        <br>
-                        <a href="https://drive.google.com/file/d/18UQSFzY9kdABAWTxDMgy_uBmery6-2q_/view?usp=sharing" style="--i:11" class="abtbtn-box" target="_blank">Download Resume</a>
+                    <p class="about-intro">
+                        I am a passionate Full-Stack Developer driven by the challenge of turning complex problems into
+                        elegant, user-centric solutions. With a strong foundation in both frontend aesthetics and
+                        backend logic, I build web applications that are not only visually engaging but also robust and
+                        scalable. I am constantly learning and adapting to modern technologies to stay ahead in the
+                        evolving digital landscape.
                     </p>
-                </div>
-            </div>
-        </section>
-
-        
-        <section id="Skills">
-            <h1 class="subtitle">My <span>Skills</span></h1>
-            <div class="sec">
-                <div class="container1">
-                    <h1 class="heading1">Technical Skills</h1>
-                    <div class="Technical-bars">
-
-                        <div class="bar"><i class='bx bxl-html5' style="color: #c9332e;"></i>
-                            <div class="info">
-                                <span>HTML <span class="addhtml"></span></span>
-                            </div>
-                            <div class="progress-line html">
-                                <span></span>
-                            </div>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <i class='bx bx-code-alt'></i>
+                            <h3>Problem Solving</h3>
+                            <p>I enjoy tackling complex challenges and finding elegant solutions</p>
                         </div>
-
-                        <div class="bar"><i class='bx bxl-css3' style="color: #147bbc;"></i>
-                            <div class="info">
-                                <span>CSS <span class="addcss"></span></span>
-                            </div>
-                            <div class="progress-line css">
-                                <span></span>
-                            </div>
+                        <div class="highlight-card">
+                            <i class='bx bx-palette'></i>
+                            <h3>UI Focus</h3>
+                            <p>Creating intuitive and visually appealing user interfaces</p>
                         </div>
-
-                        <div class="bar"><i class='bx bxl-python' style="color: #b0bc1e;"></i>
-                            <div class="info">
-                                <span>Python <span class="addpy"></span></span>
-                            </div>
-                            <div class="progress-line python">
-                                <span></span>
-                            </div>
-                        </div>
-
-                        <div class="bar"><i class='bx bxl-java' style="color: #c95d2e;"></i>
-                            <div class="info">
-                                <span>Java <span class="addjava"></span></span>
-                            </div>
-                            <div class="progress-line java">
-                                <span></span>
-                            </div>
-                        </div>
-
-                        <div class="bar"><i class='bx bxl-c-plus-plus'style="color: #3db2fc;"></i>
-                            <div class="info">
-                                <span>C/C++ <span class="addc"></span></span>
-                            </div>
-                            <div class="progress-line cpls">
-                                <span></span>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-                <div class="container2">
-                    <h1 class="heading1">Professional Skills</h1>
-                    <div class="radial-bars">
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="80" r="80"></circle>
-                                <circle class="path path-1" cx="100" cy="80" r="80"></circle>
-                            </svg>
-                            <div class="percentage">60%</div>
-                            <div class="text">Problem Solving</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="80" r="80"></circle>
-                                <circle class="path path-2" cx="100" cy="80" r="80"></circle>
-                            </svg>
-                            <div class="percentage">70%</div>
-                            <div class="text">Creativity</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="80" r="80"></circle>
-                                <circle class="path path-3" cx="100" cy="80" r="80"></circle>
-                            </svg>
-                            <div class="percentage">80%</div>
-                            <div class="text">Communication</div>
-                        </div>
-
-                        <div class="radial-bar">
-                            <svg x="0px" y="0px" viewBox="0 0 200 200">
-                                <circle class="progress-bar" cx="100" cy="80" r="80"></circle>
-                                <circle class="path path-4" cx="100" cy="80" r="80"></circle>
-                            </svg>
-                            <div class="percentage">90%</div>
-                            <div class="text">Teamwork</div>
+                        <div class="highlight-card">
+                            <i class='bx bx-server'></i>
+                            <h3>Backend Exposure</h3>
+                            <p>Building scalable APIs and microservices architecture</p>
                         </div>
                     </div>
+                    <a href="https://drive.google.com/file/d/1aSxAGGFZ-hPF60CbwoXc7pKhUM50SJgj/view?usp=sharing" class="btn btn-primary" target="_blank">Download Resume</a>
                 </div>
             </div>
-        </section>
-
-        <section id="Projects">
-            <div id="portfolio" class="services">
-                <div class="main-text" id="serv">
-                    <h2>My <span>Projects</span></h2>
-                    <div class="serv-container">
-                        <div class="row">
-                            <img src="./img/FMD.png">
-                            <div class="layer">
-                                <h5>Face Mask Detection</h5>
-                                <p>Face mask of the people are detected by using OpenCV, Python and find out the person without mask.</p>
-
-                                <a href="#"><i class='bx bxs-face-mask' style="color: aliceblue;"></i></a>
-
-                            </div>
-                        </div>
-
-                        <div class="row">
-                            <img src="./img/DD.png">
-                            <div class="layer">
-                                <h5>Drowsiness Detection</h5>
-                                <p>The face of the driver is captured and eye is detected by OpenCV, Python. If eye is closed alarm rings.</p>
-
-                                <a href="#"><i class='bx bxs-low-vision' style="color: aliceblue;"></i></a>
-                                
-                            </div>
-                        </div>
-
-                        <div class="row">
-                            <img src="./img/DA.png">
-                            <div class="layer">
-                                <h5>Desktop Application</h5>
-                                <p>A windows application to manage the work of the staff’s in the company by using Python Tkinter and SQL.</p>
-
-                                <a href="#"><i class='bx bx-desktop' style="color: aliceblue;"></i></a>
-                                
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="Services">
-            <div class="project">
-                <div class="container">
-                    <h1 class="sub-title">My <span>Services</span></h1>
-                    <div class="prj-list">
-                        <div>
-                            <i class='bx bx-code' style="color: #00eeff;"></i>
-                            <h2>Web Development</h2>
-                            <p>Plan, create and code internet sites and web pages with modern and artful design.</p>
-                            
-                        </div>
-                        <div>
-                            <i class='bx bx-cube' style="color: #00eeff;"></i>
-                            <h2>UI / UX Design</h2>
-                            <p>Specialized in creating clean, artful design that are both intuitive and functional.</p>
-                            
-                        </div>
-                        <div>
-                            <i class='bx bxl-android' style="color: #00eeff;"></i>
-                            <h2>Software Development</h2>
-                            <p>Mobile application developer with knowledge of Java and Android Studio.</p>
-                            
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <section class="contacts" id="Contact">
-            <div class="contact-text">
-                <h2>Contact <span>Me</span></h2>
-                <h4>Let's Work Together</h4>
-                <div class="contact-list">
-                    <li><i class='bx bxs-send'></i>midhun890390@gmail.com</li>
-                    <li><i class="bx bxs-phone-call" ></i>8903909217</li>
-                </div>
-                <div class="contact-icons">
-                    <a href="https://github.com/vsmidhun21" target="_blank"><i class='bx bxl-github'></i></a>
-                    <a href="https://www.youtube.com/@Unlucky_Coder21"><i class='bx bxl-youtube'></i></a>
-                    <a href="https://instagram.com/midhun_021?utm_source=qr&igshid=ZDc4ODBmNjlmNQ%3D%3D" target="_blank"><i class="bx bxl-instagram"></i></a>
-                    <a href="https://www.linkedin.com/in/midhun-v-s" target="_blank"><i class="bx bxl-linkedin"></i></a>
-                </div>
-            </div>
-            
-        </section>
-        
-        <div class="last-text">
-            <p>Developed by Midhun <i class='bx bx-copyright' style="color: white;"></i> 2024</p>
         </div>
-        <a href="#Home" class="top"><i class='bx bx-up-arrow-alt' ></i></a>
+    </section>
 
-        <script src="./files/script.js"></script>
-    </body>  
+    <!-- Skills Section -->
+    <section class="skills" id="Skills">
+        <div class="container">
+            <h2 class="section-title">Technical <span>Expertise</span></h2>
+            <div class="skills-wrapper">
+
+                <!-- Frontend -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class='bx bx-code-alt'></i>
+                        <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <div class="skill-tag">
+                            <i class='bx bxl-html5'></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-css3'></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-javascript'></i>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-react'></i>
+                            <span>React.js</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-tailwind-css'></i>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class='bx bx-server'></i>
+                        <h3>Backend Architecture</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <div class="skill-tag">
+                            <i class='bx bxl-spring-boot'></i>
+                            <span>Spring Boot</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bx-network-chart'></i>
+                            <span>Microservices</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxs-data'></i>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bx-lock-alt'></i>
+                            <span>Spring Security</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Database -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class='bx bx-data'></i>
+                        <h3>Database Management</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <div class="skill-tag">
+                            <i class='bx bxl-postgresql'></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxs-data'></i>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category-card">
+                    <div class="category-header">
+                        <i class='bx bx-wrench'></i>
+                        <h3>DevOps & Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <div class="skill-tag">
+                            <i class='bx bxl-git'></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-github'></i>
+                            <span>GitHub</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bxl-docker'></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-tag">
+                            <i class='bx bx-terminal'></i>
+                            <span>Linux</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="Projects">
+        <div class="container">
+            <h2 class="section-title">My <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- UsabilityHub Clone -->
+                <div class="project-card" data-project="usabilityhub">
+                    <div class="project-image">
+                        <img src="img/UsabilityHub.png" alt="UsabilityHub Clone">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourxharsh19/usability" class="project-link" target="_blank"
+                                    aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="https://yourxharsh19.github.io/usability/" class="project-link" target="_blank"
+                                    aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">UsabilityHub Clone</h3>
+                        <p class="project-description">
+                            A pixel-perfect, responsive reproduction of the UsabilityHub homepage. This project
+                            demonstrates mastery of semantic HTML, modern CSS layouts (Flexbox/Grid), and attention to
+                            visual detail.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RhythmX Music Player -->
+                <div class="project-card" data-project="rhythmx">
+                    <div class="project-image">
+                        <img src="img/RhythmX.png" alt="RhythmX Music Player">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourxharsh19/RhythmX" class="project-link" target="_blank"
+                                    aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="https://yourxharsh19.github.io/RhythmX/" class="project-link" target="_blank"
+                                    aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">RhythmX – Music Player</h3>
+                        <p class="project-description">
+                            A dynamic web-based music player featuring a custom audio engine, intuitive playlist
+                            management, and a sleek, immersive UI inspired by top streaming services.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nike Clone -->
+                <div class="project-card" data-project="nike">
+                    <div class="project-image">
+                        <img src="img/Nike.png" alt="Nike Clone">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourxharsh19/Nike-LandingPage-Clone" class="project-link"
+                                    target="_blank" aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="https://yourxharsh19.github.io/Nike-LandingPage-Clone/" class="project-link"
+                                    target="_blank" aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Nike Clone</h3>
+                        <p class="project-description">
+                            A high-fidelity e-commerce interface built with React and Vite. It features advanced
+                            component composition, fluid animations, and a fully responsive design system mirroring the
+                            premium Nike brand experience.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">HTML</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backroad Tours -->
+                <div class="project-card" data-project="backroad">
+                    <div class="project-image">
+                        <img src="img/Backroad.png" alt="Backroad Tours" onerror="this.src='img/UsabilityHub.png'">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourxharsh19/Backroad-Tours" class="project-link"
+                                    target="_blank" aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="https://backroad-tourcom.netlify.app/" class="project-link" target="_blank"
+                                    aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Backroad Tours</h3>
+                        <p class="project-description">
+                            An engaging travel landing page utilizing React to deliver a smooth user experience.
+                            Features include parallax scrolling, modular component architecture, and an inviting,
+                            adventure-themed design.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Vite</span>
+                            <span class="tech-badge">CSS</span>
+                            <span class="tech-badge">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SwiftCart -->
+                <div class="project-card" data-project="swiftcart">
+                    <div class="project-image">
+                        <img src="img/SwiftCart.png" alt="SwiftCart">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" target="_blank" aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="#" class="project-link" target="_blank" aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">SwiftCart</h3>
+                        <p class="project-description">
+                            A robust e-commerce backend built with Spring Boot and PostgreSQL. Designed as a
+                            Microservices architecture to handle high concurrency, ensuring scalability and data
+                            integrity for enterprise-level operations.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Microservices</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UPIQ Full-Stack Platform -->
+                <div class="project-card" data-project="upiq">
+                    <div class="project-image">
+                        <img src="img/UPIQ.png" alt="UPIQ Platform">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/yourxharsh19/UPIQ-PROD" class="project-link" target="_blank"
+                                    aria-label="GitHub">
+                                    <i class='bx bxl-github'></i>
+                                </a>
+                                <a href="https://upiq.vercel.app/login" class="project-link" target="_blank"
+                                    aria-label="Live Demo">
+                                    <i class='bx bx-link-external'></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">UPIQ Full-Stack Platform</h3>
+                        <p class="project-description">
+                            A comprehensive full-stack fintech platform enabling secure peer-to-peer transactions.
+                            Integrates a responsive React frontend with a secure Spring Boot backend and PostgreSQL,
+                            following industry best practices for financial data.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">PostgreSQL</span>
+                            <span class="tech-badge">Monolithic</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="Contact">
+        <div class="container">
+            <h2 class="section-title">Contact <span>Me</span></h2>
+            <p class="contact-subtitle">Let's Work Together</p>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class='bx bx-envelope'></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p class="email-text" id="emailText">harshdeep.2k6@gmail.com</p>
+                            <button class="copy-btn" id="copyEmail" aria-label="Copy email">
+                                <i class='bx bx-copy'></i> Copy
+                            </button>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://github.com/yourxharsh19" class="social-link" target="_blank"
+                            aria-label="GitHub">
+                            <i class='bx bxl-github'></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/harshdeep-singh-dev/" class="social-link" target="_blank"
+                            aria-label="LinkedIn">
+                            <i class='bx bxl-linkedin'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Send Message</span>
+                        <i class='bx bx-send'></i>
+                    </button>
+                    <div class="form-success" id="formSuccess">
+                        <i class='bx bx-check-circle'></i>
+                        <span>Message sent successfully!</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Developed by Harshdeep <i class='bx bx-copyright'></i> 2024</p>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <a href="#Home" class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class='bx bx-up-arrow-alt'></i>
+    </a>
+
+    <script src="./files/script.js"></script>
+</body>
+
 </html>
-
